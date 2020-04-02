@@ -26,3 +26,42 @@ A tic-tac-toe board will be included in the screen of the main gameplay. Informa
 Player 1 will use the cross (X) symbol while Player 2 will use the circle (O) symbol. 
 
 The players will add the cross or circle by clicking the empty space on the board using their mouse. The players will take their turns to add cross or circle to the tic-tac-toe board. Sound is played during the game. 
+![Capture](https://user-images.githubusercontent.com/62086514/78232091-571d1a00-7506-11ea-8917-33a9c824a265.PNG)
+
+### Gameplay
+* The game will start with an empty 3x3 board. 
+
+* Each player will have his or her own symbol, either circle (O) or cross (X) and they will use the same symbol throughout the game. 
+
+* Player 1 will use the cross (X) symbol while Player 2 will use the circle (O) symbol. 
+
+* One of the players will start the game first by adding the symbol into the empty space of the board. 
+
+* When the first player has finished his or her turn, it is the turn of the second player. 
+
+* When one of the players has 3 of his or her symbols in a row regardless it is horizontal, vertical or diagonal, that player wins and the game is over. 
+
+* The score of the two players will be recorded and displayed on the screen of the main gameplay once the game is over. 
+
+### Assets
+Images: 
+
+* Tic-Tac-Toe grid 
+
+* Circle (O) 
+
+* Cross (X) 
+
+Sounds: 
+
+* Sound for the background music of the game 
+
+* Sound effect when the players add their symbol into the board 
+
+Other: 
+
+* Board that shows the turn of the players 
+
+* Scoreboard 
+
+* Board which display the instructions of the game 
