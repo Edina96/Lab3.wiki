@@ -9,7 +9,7 @@ Game Title: Tic-Tac-Toe
 
 ## Overview of the Gameplay
 ### Description
-Tic-Tac-Toe is a simple two player strategy game which also known as “noughts and crosses” or “Xs and Os”. Each player takes turns marking the 3x3 grid with X and O. The first player who succeed in placing his marks in a row wins regardless of whether it is horizontal, vertical, or diagonal row.
+Tic-Tac-Toe is a simple two player strategy game. It is also known as “noughts and crosses” or “Xs and Os”. Each player takes turns marking the 3x3 grid with X and O. The first player who succeed in placing his marks in a row wins regardless of whether it is horizontal, vertical, or diagonal row.
 ### Target Platform
 Windows
 ### Visual Style
